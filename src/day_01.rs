@@ -1,4 +1,3 @@
-
 use rustc_hash::FxHashMap;
 use std::fs;
 use time::OffsetDateTime;
@@ -55,8 +54,8 @@ pub fn run() {
 
 #[cfg(test)]
 mod tests {
-    use rustc_hash::FxHashMap;
     use crate::day_01::{parse_crates, product_least_n, product_top_n};
+    use rustc_hash::FxHashMap;
 
     const EXAMPLE_INPUT: &str = "57
 57
